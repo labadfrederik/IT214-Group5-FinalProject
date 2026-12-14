@@ -41,21 +41,31 @@ public class Dashboard extends JFrame {
             "Reports",
             "Logout"
         };
-
         for (String menu : menus) {
 
-            JButton btn = new JButton(menu);
-            btn.setFocusPainted(false);
+         JButton btn = new JButton(menu);
+             btn.setFocusPainted(false);
 
             sidebar.add(btn);
 
-            if (menu.equals("Logout")) {
-                btn.addActionListener(e -> {
-                    dispose();
-                    new LoginForm().setVisible(true);
-                });
-            }
-        }
+            if (menu.equals("Patients")) {
+             btn.addActionListener(e -> {
+            new PatientsForm().setVisible(true);
+         });
+     }
+     if (menu.equals("Doctors")) {
+        btn.addActionListener(e -> {
+            new DoctorsForm().setVisible(true);
+        });
+    }
+
+    if (menu.equals("Logout")) {
+        btn.addActionListener(e -> {
+            dispose();
+            new LoginForm().setVisible(true);
+        });
+    }
+}
 
         // MAIN CONTENT
         JPanel content = new JPanel();
