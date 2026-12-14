@@ -63,6 +63,16 @@ public class Dashboard extends JFrame {
             new AppointmentForm().setVisible(true);
         });
     }
+    if (menu.equals("Consultation Records")) {
+        btn.addActionListener(e -> {
+            new ConsultationForm().setVisible(true);
+        });
+    }
+    if (menu.equals("Reports")) {
+        btn.addActionListener(e -> {
+            new ReportsForm().setVisible(true);
+        });
+    }
 
     if (menu.equals("Logout")) {
         btn.addActionListener(e -> {
