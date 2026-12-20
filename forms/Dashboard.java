@@ -37,7 +37,7 @@ public class Dashboard extends JFrame {
             "Patients",
             "Doctors",
             "Appointment",
-            "Consultation Records",
+            "Consultation",
             "Reports",
             "Logout"
         };
@@ -64,6 +64,18 @@ public class Dashboard extends JFrame {
               if (menu.equals("Appointment")) {
         btn.addActionListener(e -> {
             new AppointmentForm().setVisible(true);
+        });
+    }
+
+             if (menu.equals("Consultation")) {
+        btn.addActionListener(e -> {
+            new ConsultationForm().setVisible(true);
+        });
+    }
+
+             if (menu.equals("Reports")) {
+        btn.addActionListener(e -> {
+            new ReportsForm().setVisible(true);
         });
     }
 
