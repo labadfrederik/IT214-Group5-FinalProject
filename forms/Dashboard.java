@@ -49,6 +49,18 @@ public class Dashboard extends JFrame {
 
             sidebar.add(btn);
 
+            if (menu.equals("Patients")) {
+        btn.addActionListener(e -> {
+            new PatientsForm().setVisible(true);
+        });
+    }
+
+               if (menu.equals("Doctors")) {
+        btn.addActionListener(e -> {
+            new DoctorsForm().setVisible(true);
+        });
+    }
+
             if (menu.equals("Logout")) {
                 btn.addActionListener(e -> {
                     dispose();
